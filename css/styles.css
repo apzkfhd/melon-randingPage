@@ -1,0 +1,447 @@
+/* font */
+@import url("//fonts.googleapis.com/earlyaccess/notosanskr.css");
+
+/* 서브 폰트 */
+
+@font-face {
+  font-family: "SpokaHanSansNeo";
+  src: url("https://cdn.jsdelivr.net/gh/projectnoonnu/noonfonts_2108@1.1/SpoqaHanSansNeo-Thin.woff") format("woff");
+  font-weight: 100;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "SpokaHanSansNeo";
+  src: url("https://cdn.jsdelivr.net/gh/projectnoonnu/noonfonts_2108@1.1/SpoqaHanSansNeo-Light.woff") format("woff");
+  font-weight: 300;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "SpokaHanSansNeo";
+  src: url("https://cdn.jsdelivr.net/gh/projectnoonnu/noonfonts_2108@1.1/SpoqaHanSansNeo-Regular.woff") format("woff");
+  font-weight: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "SpokaHanSansNeo";
+  src: url("https://cdn.jsdelivr.net/gh/projectnoonnu/noonfonts_2108@1.1/SpoqaHanSansNeo-Medium.woff") format("woff");
+  font-weight: 500;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "SpokaHanSansNeo";
+  src: url("https://cdn.jsdelivr.net/gh/projectnoonnu/noonfonts_2108@1.1/SpoqaHanSansNeo-Bold.woff") format("woff");
+  font-weight: 700;
+  font-display: swap;
+}
+
+/* 특색 폰트*/
+
+@font-face {
+  font-family: "NexonMaplestory";
+  src: url("https://cdn.jsdelivr.net/gh/projectnoonnu/noonfonts_20-04@2.1/MaplestoryOTFLight.woff") format("woff");
+  font-weight: 300;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "NexonMaplestory";
+  src: url("https://cdn.jsdelivr.net/gh/projectnoonnu/noonfonts_20-04@2.1/MaplestoryOTFBold.woff") format("woff");
+  font-weight: 700;
+  font-display: swap;
+}
+
+/*  */
+
+:root {
+  --bgc-color: linear-gradient(360deg, #471da8 37.44%, #5531a9 81.59%, #995495 106.66%);
+  --badge-bgc: linear-gradient(91.39deg, #7b48ee 10.77%, #9734f9 55.14%);
+
+  --white: #fff;
+  --black: #000;
+  --melon-key-color: #33ff15;
+  --main-color: #00ffd5;
+  --price-footer-bg: #1c1c1c;
+  --unlimited-bg: #ff51ff;
+  --unlimited-offline-bg: #6668ff;
+  --btn-border: #cacaca;
+  --purchase-caption: #8e8883;
+  --footer-caption: #8e8e8e;
+  --footer-more: #27a714;
+
+  --error: #f02c2c;
+  --footer-font-color: #8e8e8e;
+}
+
+* {
+  margin: 0 auto;
+  padding: 0;
+  box-sizing: border-box;
+}
+html {
+  scroll-behavior: smooth;
+  font-size: 62.5%;
+}
+body {
+  font-family: "Noto Sans", sans-serif;
+  color: var(--white);
+  font-size: 1.6rem;
+  font-weight: 500;
+  line-height: 1.6;
+  font-optical-sizing: auto;
+}
+ul,
+li {
+  list-style: none;
+}
+a {
+  display: block;
+  text-decoration: none;
+}
+img {
+  border: 0;
+  vertical-align: middle;
+}
+button {
+  border: none;
+  background: none;
+  color: var(--white);
+  cursor: pointer;
+}
+em {
+  font-style: normal;
+}
+strong {
+  color: var(--main-color);
+}
+i {
+  margin: 0;
+}
+/* container */
+.container {
+  background: var(--bgc-color);
+  width: 100%;
+  height: 100%;
+}
+
+.inner {
+  width: 100%;
+  max-width: 164rem;
+  padding: 0 2rem;
+}
+
+/* .randing-bg {
+  position: absolute;
+  top: 244px;
+  left: 107px;
+  width: 1600px;
+  height: 100%;
+  overflow: hidden;
+  background: url("../assets/images/background-img.png") no-repeat top / cover;
+} */
+
+.promostion-section {
+  position: relative;
+  width: 100%;
+  height: 100%;
+  padding-top: 12rem;
+}
+.promostion-section .inner {
+  display: flex;
+  flex-direction: column;
+  justify-self: center;
+}
+.promostion-section .top {
+  display: flex;
+  flex-direction: column;
+  gap: 5rem;
+}
+.promostion-section .logo {
+  height: 100%;
+}
+.promostion-section .logo img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+.promostion-section .title {
+  display: flex;
+  flex-direction: column;
+  font-weight: 700;
+  font-size: 12.8rem;
+  line-height: 1.4;
+}
+.promostion-section .ticket {
+  position: relative;
+  margin-top: 4.8rem;
+}
+.promostion-section .ticket-img {
+  width: 120rem;
+  height: 60rem;
+  background: url("../assets/images/ticket.png") no-repeat center / cover;
+  filter: drop-shadow(20px 25px 10px rgba(0, 0, 0, 0.4));
+}
+.promostion-section .ticket .badge {
+  position: absolute;
+  top: 9.4rem;
+  left: 23rem;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 0.8rem 4.8rem;
+  border-radius: 12rem;
+  font-family: "SpokaHanSansNeo";
+  font-weight: 700;
+  font-size: 5.4rem;
+
+  background: var(--badge-bgc);
+}
+.promostion-section .ticket .title {
+  position: absolute;
+  top: 20.8rem;
+  left: 23rem;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-family: "SpokaHanSansNeo";
+  font-weight: 700;
+  font-size: 15.2rem;
+}
+.promostion-section .ticket .caption {
+  position: absolute;
+  top: 42rem;
+  left: 23rem;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-family: "SpokaHanSansNeo";
+  font-weight: 700;
+  font-size: 4rem;
+}
+.promostion-section .bacode {
+  position: absolute;
+  top: 43.5rem;
+  left: 80rem;
+  width: 16rem;
+  height: 4rem;
+  background: url("../assets/images/barcode.png") no-repeat center / cover;
+}
+.promostion-section .bot {
+  margin-top: 4.8rem;
+  text-align: center;
+  font-family: "SpokaHanSansNeo";
+  font-weight: 700;
+  font-size: 4.8rem;
+}
+/*  */
+.participation-seciton,
+.purchase-seciton {
+  position: relative;
+  width: 100%;
+}
+.participation-seciton .inner,
+.purchase-seciton .inner {
+  margin-top: 14rem;
+  justify-self: center;
+}
+.participation-seciton .top,
+.purchase-seciton .top {
+  display: flex;
+  align-items: center;
+  gap: 4rem;
+  border-bottom: 1px solid var(--white);
+}
+.participation-seciton .title-img,
+.purchase-seciton .title-img {
+  position: relative;
+  margin: 0;
+}
+.participation-seciton .title-img img,
+.purchase-seciton .title-img img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+.participation-seciton .title,
+.purchase-seciton .title {
+  font-family: "SpokaHanSansNeo";
+  font-weight: 700;
+  font-size: 9.6rem;
+  margin: 0;
+}
+.participation-wrap,
+.purchase-wrap {
+  width: 100%;
+  padding: 0 3.8rem;
+  margin-top: 8rem;
+  display: flex;
+  justify-content: space-between;
+}
+.participation-wrap .info {
+  flex: 1;
+  padding: 2rem 0;
+}
+.participation-wrap .info-top {
+  position: relative;
+}
+.participation-wrap .info-top .tit {
+  font-family: "NexonMaplestory";
+  font-weight: 700;
+  font-size: 4.8rem;
+  color: var(--melon-key-color);
+}
+.participation-wrap .info-top .sub {
+  margin-top: 1.2rem;
+  font-size: 2rem;
+  line-height: 1.4;
+  height: 8rem;
+}
+.participation-wrap .btn-wrap {
+  margin-top: 6rem;
+  padding: 1rem;
+  border-radius: 2rem;
+  background-color: var(--melon-key-color);
+}
+.participation-wrap .btn {
+  width: 28.8rem;
+  height: 8rem;
+  background-color: var(--white);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 1.2rem;
+  border: 1px solid var(--btn-border);
+}
+.participation-wrap .btn-img {
+  width: 2rem;
+  height: 2.4rem;
+  margin: 0;
+}
+.participation-wrap .btn-img img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+.participation-wrap .btn-tit {
+  font-size: 2rem;
+  letter-spacing: -6%;
+  color: var(--black);
+  margin: 0;
+}
+/*  */
+.purchase-wrap .info {
+  display: flex;
+  flex-direction: column;
+  gap: 5rem;
+  width: 56rem;
+  background-color: var(--price-footer-bg);
+  border-radius: 3rem;
+  overflow: hidden;
+}
+.purchase-wrap .info-top {
+  margin-top: 3rem;
+  padding: 0 2rem;
+  width: 100%;
+}
+.purchase-wrap .info-top .tit {
+  font-size: 3.2rem;
+  font-family: "SpokaHanSansNeo";
+  font-weight: 700;
+}
+.purchase-wrap .info-top .caption {
+  font-family: "SpokaHanSansNeo";
+  color: var(--purchase-caption);
+  font-family: 600;
+}
+.purchase-wrap .price-info {
+  display: flex;
+  justify-content: flex-end;
+  align-items: center;
+  gap: 2rem;
+  margin: 0;
+  padding: 0 2rem;
+}
+.purchase-wrap .price-info .fixde-price {
+  margin: 0;
+  color: var(--purchase-caption);
+  font-size: 3.2rem;
+}
+.purchase-wrap .price-info .promostion-price {
+  margin: 0;
+  font-family: "SpokaHanSansNeo";
+  font-weight: 700;
+  font-size: 4rem;
+}
+.purchase-wrap .purchase {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  width: 100%;
+  padding: 1rem 2rem;
+  font-family: "SpokaHanSansNeo";
+  font-size: 2rem;
+}
+.purchase-wrap .short-cut {
+  background-color: var(--unlimited-bg);
+}
+.purchase-wrap .offline-cut {
+  background-color: var(--unlimited-offline-bg);
+}
+/*  */
+.footer-section {
+  margin-top: 14rem;
+  position: relative;
+  width: 100%;
+  background-color: var(--price-footer-bg);
+}
+.footer-section .inner {
+  padding: 6rem 0;
+  display: flex;
+  align-items: flex-end;
+  justify-content: space-between;
+}
+.footer-section .precautions-use {
+  display: flex;
+  flex-direction: column;
+  gap: 3rem;
+}
+.precautions-use .footer-wrap {
+  margin: 0;
+}
+.precautions-use .footer-wrap .title {
+  font-family: "SpokaHanSansNeo";
+  font-size: 2rem;
+  font-weight: 700;
+}
+.precautions-use .footer-wrap .caption {
+  margin-top: 0.8rem;
+  font-family: "SpokaHanSansNeo";
+  color: var(--footer-caption);
+}
+.precautions-use .footer-wrap .caption p {
+}
+.precautions-use .footer-wrap .caption .phone {
+  color: var(--error);
+}
+.precautions-use .footer-wrap .caption .more {
+  color: var(--footer-more);
+}
+.precautions-use .footer-wrap .caption .service {
+  font-weight: 600;
+  display: block;
+  padding-left: 1em;
+  text-indent: -1em;
+}
+.footer-section .foot-logo {
+  width: 23rem;
+  height: 5.7rem;
+}
+.footer-section .foot-logo img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  opacity: 0.5;
+}
